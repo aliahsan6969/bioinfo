@@ -1,0 +1,6 @@
+Descriptor,Statistics,p-value,alpha,Interpretation
+pIC50,6.0,0.20719629817229768,0.05,Same distribution (fail to reject H0)
+MW,3.0,1.0,0.05,Same distribution (fail to reject H0)
+LogP,5.0,0.5714285714285714,0.05,Same distribution (fail to reject H0)
+NumHDonors,2.5,1.0,0.05,Same distribution (fail to reject H0)
+NumHAcceptors,5.0,0.4178869643175006,0.05,Same distribution (fail to reject H0)
